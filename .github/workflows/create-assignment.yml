@@ -68,8 +68,3 @@ jobs:
                             -Method POST `
                             -Headers $headers `
                             -Body $body
-
-          Invoke-RestMethod -Uri "https://api-private.atlassian.com/automation/webhooks/jira/a/95ed459f-85dd-4569-9142-0d1bfec1d210/01a22d4e-67b4-77f7-b5ff-00b05ce7b4eb" `
-                            -Method POST `
-                            -Headers $headers `
-                            -Body $body
